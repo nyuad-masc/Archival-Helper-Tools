@@ -1,0 +1,1 @@
+find * -type f -exec md5 -r {} \\; > manifest-md5.txt
